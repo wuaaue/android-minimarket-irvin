@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "by.mirmarket.app-mergeDebugResources-55:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\danik\\.gradle\\caches\\9.6.0\\transforms\\ad046a673d2ad7323ac15d1e0a62c18c\\transformed\\material3-release\\res\\values-v30\\values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

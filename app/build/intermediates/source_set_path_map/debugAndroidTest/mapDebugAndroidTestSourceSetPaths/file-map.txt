@@ -1,0 +1,4 @@
+by.mirmarket.app.test.app-androidTest-0 D:\IRVIN\app\build\generated\res\resValues\androidTest\debug
+by.mirmarket.app.test.app-mergeDebugAndroidTestResources-1 D:\IRVIN\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+by.mirmarket.app.test.app-mergeDebugAndroidTestResources-2 D:\IRVIN\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+by.mirmarket.app.test.app-debugAndroidTest-3 D:\IRVIN\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

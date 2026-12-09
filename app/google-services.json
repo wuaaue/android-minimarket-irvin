@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "509642665514",
+    "project_id": "irvin-cc2c8",
+    "storage_bucket": "irvin-cc2c8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:509642665514:android:f3f194ef8b7ff955fcdd53",
+        "android_client_info": {
+          "package_name": "by.mirmarket.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApK9HZsP8jCM-8WlNpl260U4LLIDiJmEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
